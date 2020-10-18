@@ -528,7 +528,7 @@ class _QuoteListState extends State<QuoteList> {
 ```
 - we used `lists` (arrays), more in lists here :
 https://bezkoder.com/dart-list/
-- create list and fill data directly 
+- create list and fill data directly hardcoded data:
 ```
 List<String> quotes = [
     'item1',
@@ -551,3 +551,4 @@ https://medium.com/@jelenaaa.lecic/what-is-a-fat-arrow-syntax-in-dart-8015b0c81f
 https://flutterrdart.com/dart-fat-arrow-or-short-hand-syntax-tutorial/
 
 ## Lesson 18 Custom Classes
+write example 17 using classes not arrays
