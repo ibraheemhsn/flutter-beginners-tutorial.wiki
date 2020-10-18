@@ -537,16 +537,16 @@ List<String> quotes = [
   ];
 ```
 - use `map()` function which is same map function in javascript, which will go through each item in the list and apply function on the data.
-- use `toList` function.
+- use `toList` function to change the returned type to list.
 ```
  listName.map((a) => Text(a)).toList(), 
 // or without fat arrow syntax 
 listName.map(a) 
  { 
-  return Text(a)).toList();
- },
+  return Text(a);
+ }.toList(),
 ```
-- we used shorthand expression or fat arrow syntax, 
+- we used shorthand expression or fat arrow syntax for single line functions with return, 
 https://medium.com/@jelenaaa.lecic/what-is-a-fat-arrow-syntax-in-dart-8015b0c81fe2
 https://flutterrdart.com/dart-fat-arrow-or-short-hand-syntax-tutorial/
 
