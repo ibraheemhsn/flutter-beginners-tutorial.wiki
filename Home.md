@@ -488,4 +488,53 @@ class Frog extends StatelessWidget {
   }
 }
 ```
+## Lesson 17 Lists of Data
+- here is full code 
+```
+import 'package:flutter/material.dart';
+
+void main() => runApp(MaterialApp(
+  home: QuoteList()
+));
+
+class QuoteList extends StatefulWidget {
+  @override
+  _QuoteListState createState() => _QuoteListState();
+}
+
+class _QuoteListState extends State<QuoteList> {
+
+  List<String> quotes = [
+    'Be yourself; everyone else is already taken',
+    'I have nothing to declare except my genius',
+    'The truth is rarely pure and never simple'
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.grey[200],
+      appBar: AppBar(
+        title: Text('Awesome Quotes'),
+        centerTitle: true,
+        backgroundColor: Colors.redAccent,
+      ),
+      body: Column(
+        children: quotes.map((quote) => Text(quote)).toList(),
+      ),
+    );
+  }
+}
+```
+- we used `lists` (arrays), more in lists here :
+https://bezkoder.com/dart-list/
+- create list and fill data directly 
+```
+List<String> quotes = [
+    'item1',
+    'item2',
+    'item3'
+  ];
+```
+
 
