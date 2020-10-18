@@ -627,6 +627,27 @@ class Quote {
 }
 ```
 
+- we have 3 ways to define constructor
+- first way normal structor, we've already seen
+```
+Quote(String author, String text){
+  this.text = text;
+  this.author = author;
+  }
+```
+- second way : constructor with named parameters
+```
+Quote({ String author, String text }){
+    this.text = text;
+    this.author = author;
+  }
+
+```
+- third way : constructor with named parameters & automatically assigns named arguments to class properties
+```
+Quote({ this.text, this.author });
+```
+
 ## Lesson 19 Cards
 
 ```
