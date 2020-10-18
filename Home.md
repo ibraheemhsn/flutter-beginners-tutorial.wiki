@@ -536,5 +536,7 @@ List<String> quotes = [
     'item3'
   ];
 ```
+- use `map()` and `toList` functions
+`` quotes.map((quote) => Text(quote)).toList(), ``
 
-
+## Lesson 18 Custom Classes
