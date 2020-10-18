@@ -539,11 +539,11 @@ List<String> quotes = [
 - use `map()` function which is same map function in javascript, which will go through each item in the list and apply function on the data.
 - use `toList` function.
 ```
- quotes.map((quote) => Text(quote)).toList(), 
+ listName.map((a) => Text(a)).toList(), 
 // or without fat arrow syntax 
-quotes.map(quote) 
+listName.map(a) 
  { 
-  return Text(quote)).toList();
+  return Text(a)).toList();
  },
 ```
 - we used shorthand expression or fat arrow syntax, 
