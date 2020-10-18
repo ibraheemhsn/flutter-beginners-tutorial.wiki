@@ -716,3 +716,5 @@ class _QuoteListState extends State<QuoteList> {
   }
 }
 ```
+
+- we defined widget called `quoteTemplate` takes one parameter and reuse it in our UI. any widget is a simply a function with parameters and return value.
