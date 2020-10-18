@@ -536,7 +536,8 @@ List<String> quotes = [
     'item3'
   ];
 ```
-- use `map()` and `toList` functions
+- use `map()` function which is same map function in javascript, which will go through each item in the list and apply function on the data.
+- use `toList` function.
 ```
  quotes.map((quote) => Text(quote)).toList(), 
 // or without fat arrow syntax 
