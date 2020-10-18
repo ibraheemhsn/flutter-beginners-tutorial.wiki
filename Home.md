@@ -428,9 +428,9 @@ class _NinjaCardState extends State<NinjaCard> {
 ``setState(() {
             variable += 1;
           });
-``
-- using `SizedBox()` to make space between widgts. 
-- uising `Divider()` widget.
+`` to change deal with variables.
+- using `SizedBox()` widget to make space between widgts. 
+- uising `Divider()` and `CircleAvatar()` widgets.
 - use shortcut `stful` in editor to write Statefull widget.
 - in summary the statefull widget written in 2 classes like this:
 ```
@@ -453,5 +453,39 @@ class _NinjaCardState extends State<NinjaCard> {
   } //end of class
 ```
 
-## Lesson 16 Staefull widget
+## Lesson 16 Stateful widget vs Stateless widget
+
+more in this 
+https://flutter.dev/docs/development/ui/interactive
+
+- The following is a skeleton of a stateless widget subclass called GreenFrog. 
+Normally, widgets have more constructor arguments, each of which corresponds to a final property.
+```
+class GreenFrog extends StatelessWidget {
+  const GreenFrog({ Key key }) : super(key: key);
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(color: const Color(0xFF2DBD3A));
+  }
+}
+```
+- This next example shows the more generic widget Frog which can be given a color and a child:
+```
+class Frog extends StatelessWidget {
+  const Frog({
+    Key key,
+    this.color = const Color(0xFF2DBD3A),
+    this.child,
+  }) : super(key: key);
+
+  final Color color;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(color: color, child: child);
+  }
+}
+```
 
