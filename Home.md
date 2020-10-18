@@ -537,6 +537,15 @@ List<String> quotes = [
   ];
 ```
 - use `map()` and `toList` functions
-`` quotes.map((quote) => Text(quote)).toList(), ``
+`` quotes.map((quote) => Text(quote)).toList(), 
+// or without fat arrow syntax 
+quotes.map(quote) 
+ { 
+  return Text(quote)).toList();
+ },
+``
+- we used shorthand expression or fat arrow syntax, 
+https://medium.com/@jelenaaa.lecic/what-is-a-fat-arrow-syntax-in-dart-8015b0c81fe2
+https://flutterrdart.com/dart-fat-arrow-or-short-hand-syntax-tutorial/
 
 ## Lesson 18 Custom Classes
